@@ -10,3 +10,5 @@ mlflow
 fastapi
 uvicorn
 react
+requests
+beautifulsoup4
