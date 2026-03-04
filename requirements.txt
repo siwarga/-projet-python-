@@ -4,3 +4,11 @@ scikit-learn
 matplotlib
 seaborn
 jupyter
+xgboost
+imbalanced-learn
+mlflow
+fastapi
+uvicorn
+react
+requests
+beautifulsoup4
